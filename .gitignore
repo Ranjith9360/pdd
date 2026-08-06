@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.apk
+.gradle/
+local.properties
+.idea/
+*.log

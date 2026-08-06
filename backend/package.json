@@ -29,7 +29,7 @@
     "stripe": "^13.5.0",
     "redis": "^4.6.11",
     "bull": "^4.11.4",
-    "geo-distance": "^0.0.6"
+    "geo-distance": "^0.2.0"
   },
   "devDependencies": {
     "nodemon": "^3.0.2",
