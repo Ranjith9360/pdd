@@ -1,0 +1,184 @@
+{
+  "users": [
+    {
+      "_id": "pgirmoua3",
+      "name": "shyam",
+      "email": "ganesh442006@gmail.com",
+      "password": "$2a$10$ALPAAbt/80SzfnMWTzKpuOU24dQWNgNdWEGVWZr7R9XpfL4touvOS",
+      "phone": "6476667798",
+      "role": "passenger"
+    },
+    {
+      "_id": "uiorjn72l",
+      "name": "xyz",
+      "email": "ranjithssrimass@gmail.com",
+      "password": "$2a$10$yLWfmafl9kOZT41PfIOUIeoz9SRmx6HstyTh7FYCUV8Eiy2KyPpDK",
+      "phone": "6897666689",
+      "role": "passenger"
+    },
+    {
+      "_id": "55ej7vb0m",
+      "name": "hsfdfg",
+      "email": "shyamganeshc4292.sse@saveetha.com",
+      "password": "$2a$10$etLfaMKlHImhW4CZ.TL7JORVFq6pDGJCCagsdloUbh0R4Ge5FvzBm",
+      "phone": "2666253555",
+      "role": "passenger"
+    }
+  ],
+  "rides": [
+    {
+      "_id": "eowiaxztu",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "fare": 18,
+      "type": "on-demand",
+      "status": "accepted"
+    },
+    {
+      "_id": "3f3zkc7oo",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "fare": 18,
+      "type": "on-demand",
+      "status": "accepted"
+    },
+    {
+      "_id": "uzdu717ee",
+      "pickup": {
+        "address": "chennai",
+        "lat": 0,
+        "lng": 0
+      },
+      "dropoff": {
+        "address": "banglore",
+        "lat": 0,
+        "lng": 0
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "notes": "",
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 81,
+      "surge": 1.1,
+      "createdAt": "2026-05-11T16:30:09.184Z"
+    },
+    {
+      "_id": "rdihb9ofg",
+      "pickup": {
+        "address": "cchennai",
+        "lat": 0,
+        "lng": 0
+      },
+      "dropoff": {
+        "address": "banglore",
+        "lat": 0,
+        "lng": 0
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "notes": "",
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 81,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:33:29.518Z"
+    },
+    {
+      "_id": "mf8xgi5h8",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "status": "accepted",
+      "distance": 3,
+      "duration": 10,
+      "fare": 28,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:34:54.649Z"
+    },
+    {
+      "_id": "60r2r697n",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 12,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:35:12.702Z"
+    },
+    {
+      "_id": "37o4yipq8",
+      "pickup": {
+        "address": "chennai",
+        "lat": 0,
+        "lng": 0
+      },
+      "dropoff": {
+        "address": "banglore",
+        "lat": 0,
+        "lng": 0
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "notes": "",
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 81,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:57:54.696Z"
+    }
+  ],
+  "drivers": [],
+  "pendingOtps": {
+    "shyamganesh@gmail.com": "675877",
+    "shyamganeshc4292.sse@saveetha.com": "601017",
+    "ganesh442006@gmail.com": "241580",
+    "ranjithssivaji@gmail.com": "148907",
+    "tamlgamin1780@gmail.com": "590527",
+    "demo1234@gmail.com": "746015"
+  }
+}
