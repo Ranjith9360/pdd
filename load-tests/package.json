@@ -1,7 +1,7 @@
 {
-  "name": "pdd-pwa-load-tests",
+  "name": "goride-app-load-tests",
   "version": "1.0.0",
-  "description": "Load & Performance Testing Framework for TradeMind Backend & Frontend (500+ Unique Test Cases)",
+  "description": "Load & Performance Testing Framework for GoRide Backend & Frontend (500+ Unique Test Cases)",
   "type": "module",
   "main": "tests/load-tests.js",
   "scripts": {

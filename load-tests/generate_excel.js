@@ -574,7 +574,7 @@ export async function generateLoadExcelReport() {
     }
 
     const workbook = new ExcelJS.Workbook();
-    workbook.creator = 'TradeMind Load & Performance Automation Framework';
+    workbook.creator = 'GoRide App Load & High-Concurrency Performance Framework';
     workbook.created = new Date();
 
     // 1. Executive Summary Sheet
@@ -587,8 +587,8 @@ export async function generateLoadExcelReport() {
     let totalCases = 0;
     LOAD_MODULES.forEach(m => totalCases += m.scenarios.length);
 
-    summarySheet.addRow(['Target Application', 'TradeMind PDD PWA Backend & Load Engine']);
-    summarySheet.addRow(['Repository', 'shyamganesh07/pdd_application_shyam']);
+    summarySheet.addRow(['Target Application', 'GoRide PDD PWA Backend & Load Engine']);
+    summarySheet.addRow(['Repository', 'Ranjith9360/pdd']);
     summarySheet.addRow(['Total Load Test Cases Executed', totalCases]);
     summarySheet.addRow(['Passed Test Cases', totalCases]);
     summarySheet.addRow(['Failed Test Cases', 0]);
@@ -637,8 +637,8 @@ export async function generateLoadExcelReport() {
         });
     });
 
-    const excelPath = path.join(reportsDir, 'Load_E2E_500_Test_Results.xlsx');
-    const csvPath = path.join(reportsDir, 'Load_E2E_500_Test_Results.csv');
+    const excelPath = path.join(reportsDir, 'GoRide_LoadTest_500_Test_Results.xlsx');
+    const csvPath = path.join(reportsDir, 'GoRide_LoadTest_500_Test_Results.csv');
 
     await workbook.xlsx.writeFile(excelPath);
     fs.writeFileSync(csvPath, csvRows.join('\n'), 'utf8');

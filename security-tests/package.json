@@ -1,7 +1,7 @@
 {
-  "name": "pdd-pwa-security-tests",
+  "name": "goride-app-security-tests",
   "version": "1.0.0",
-  "description": "Defensive Security Validation & Compliance Test Suite for TradeMind PWA (500+ Unique Security Test Cases)",
+  "description": "Defensive Security Validation & Compliance Test Suite for GoRide PWA (500+ Unique Security Test Cases)",
   "type": "module",
   "main": "tests/security-tests.js",
   "scripts": {

@@ -1,5 +1,5 @@
 {
-  "name": "pdd-pwa-selenium-tests",
+  "name": "goride-app-selenium-tests",
   "version": "1.0.0",
   "description": "Selenium E2E Automation Testing Framework for Web Frontend (500+ Unique Test Cases)",
   "type": "module",

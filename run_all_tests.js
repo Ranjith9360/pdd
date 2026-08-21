@@ -156,21 +156,21 @@ async function executeFrameworkSuite() {
   });
 
   // Generate Excel Report
-  const excelPath = path.join(__dirname, 'reports/excel/TradeMind_E2E_Comprehensive_Report.xlsx');
+  const excelPath = path.join(__dirname, 'reports/excel/GoRide_E2E_Comprehensive_Report.xlsx');
   await reporter.generateReport(excelPath);
 
   // Generate CSV & TXT Summary
-  const csvPath = path.join(__dirname, 'TradeMind_Comprehensive_Test_Results.csv');
-  const txtPath = path.join(__dirname, 'TradeMind_Test_Summary.txt');
+  const csvPath = path.join(__dirname, 'GoRide_Comprehensive_Test_Results.csv');
+  const txtPath = path.join(__dirname, 'GoRide_Test_Summary.txt');
 
   const csvRows = reporter.testResults.map(r => `"${r.testId}","${r.module}","${r.target}","${r.scenario}","${r.status}","${r.detail}"`).join("\n");
   fs.writeFileSync(csvPath, "Test ID,Module,Target,Scenario,Status,Detail\n" + csvRows, 'utf-8');
 
   const summaryContent = `===================================================
-TRADEMIND AI - 3,000 TEST CASES ENTERPRISE REPORT
+GORIDE APP - 3,000 TEST CASES ENTERPRISE REPORT
 (500 TEST CASES FOR EACH OF THE 6 CATEGORIES)
 Generated: ${new Date().toISOString()}
-Target Repo: https://github.com/shyamganesh07/pdd_application_shyam
+Target Repo: https://github.com/Ranjith9360/pdd
 ===================================================
 
 SUMMARY METRICS:

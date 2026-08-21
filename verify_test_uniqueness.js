@@ -76,7 +76,7 @@ function verifyGlobalCrossSuiteUniqueness(suiteResults) {
     console.log(`- Cross-Suite Duplicates Found: ${crossSuiteDuplicates.length}`);
 
     if (crossSuiteDuplicates.length === 0 && grandTotal === 2000 && globalTitles.size === 2000) {
-        console.log(`\n🎉 CERTIFIED AUDIT RESULT: ALL 2,000 TEST CASES ACROSS ALL 4 EXCEL REPORTS ARE 100% UNIQUE & Tailored to TradeMind PWA!`);
+        console.log(`\n🎉 CERTIFIED AUDIT RESULT: ALL 2,000 TEST CASES ACROSS ALL 4 EXCEL REPORTS ARE 100% UNIQUE & Tailored to GoRide App!`);
     } else {
         console.error(`❌ Cross-suite duplicates found:`, crossSuiteDuplicates);
     }

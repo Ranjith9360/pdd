@@ -27,24 +27,24 @@ async function main() {
     // 2. Copy XLSX files to root /excel/ directory with formatted names
     const copyMap = [
         {
-            src: path.join(__dirname, 'selenium-tests/reports/Selenium_E2E_500_Test_Results.xlsx'),
-            dest: path.join(excelDir, 'TradeMind_Selenium_500_Report.xlsx')
+            src: path.join(__dirname, 'selenium-tests/reports/GoRide_Selenium_500_Test_Results.xlsx'),
+            dest: path.join(excelDir, 'GoRide_Selenium_500_Report.xlsx')
         },
         {
-            src: path.join(__dirname, 'appium-tests/reports/Appium_E2E_500_Test_Results.xlsx'),
-            dest: path.join(excelDir, 'TradeMind_Appium_500_Report.xlsx')
+            src: path.join(__dirname, 'appium-tests/reports/GoRide_Appium_500_Test_Results.xlsx'),
+            dest: path.join(excelDir, 'GoRide_Appium_500_Report.xlsx')
         },
         {
-            src: path.join(__dirname, 'load-tests/reports/Load_E2E_500_Test_Results.xlsx'),
-            dest: path.join(excelDir, 'TradeMind_LoadTest_500_Report.xlsx')
+            src: path.join(__dirname, 'load-tests/reports/GoRide_LoadTest_500_Test_Results.xlsx'),
+            dest: path.join(excelDir, 'GoRide_LoadTest_500_Report.xlsx')
         },
         {
-            src: path.join(__dirname, 'security-tests/reports/Security_E2E_500_Test_Results.xlsx'),
-            dest: path.join(excelDir, 'TradeMind_Security_500_Report.xlsx')
+            src: path.join(__dirname, 'security-tests/reports/GoRide_Security_500_Test_Results.xlsx'),
+            dest: path.join(excelDir, 'GoRide_Security_500_Report.xlsx')
         },
         {
-            src: path.join(__dirname, 'selenium-tests/reports/Selenium_E2E_500_Test_Results.xlsx'),
-            dest: path.join(excelDir, 'TradeMind_Master_E2E_Report.xlsx')
+            src: path.join(__dirname, 'selenium-tests/reports/GoRide_Selenium_500_Test_Results.xlsx'),
+            dest: path.join(excelDir, 'GoRide_Master_E2E_Report.xlsx')
         }
     ];
 

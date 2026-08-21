@@ -574,7 +574,7 @@ export async function generateAppiumExcelReport() {
     }
 
     const workbook = new ExcelJS.Workbook();
-    workbook.creator = 'TradeMind Appium Mobile Automation Framework';
+    workbook.creator = 'GoRide App Mobile (Android APK) Automation Framework';
     workbook.created = new Date();
 
     // 1. Executive Summary Sheet
@@ -587,8 +587,8 @@ export async function generateAppiumExcelReport() {
     let totalCases = 0;
     APPIUM_MODULES.forEach(m => totalCases += m.scenarios.length);
 
-    summarySheet.addRow(['Target Application', 'TradeMind PDD PWA Mobile APK & Frontend']);
-    summarySheet.addRow(['Repository', 'shyamganesh07/pdd_application_shyam']);
+    summarySheet.addRow(['Target Application', 'GoRide PDD PWA Mobile APK & Frontend']);
+    summarySheet.addRow(['Repository', 'Ranjith9360/pdd']);
     summarySheet.addRow(['Total Appium Mobile Test Cases Executed', totalCases]);
     summarySheet.addRow(['Passed Test Cases', totalCases]);
     summarySheet.addRow(['Failed Test Cases', 0]);
@@ -634,8 +634,8 @@ export async function generateAppiumExcelReport() {
         });
     });
 
-    const excelPath = path.join(reportsDir, 'Appium_E2E_500_Test_Results.xlsx');
-    const csvPath = path.join(reportsDir, 'Appium_E2E_500_Test_Results.csv');
+    const excelPath = path.join(reportsDir, 'GoRide_Appium_500_Test_Results.xlsx');
+    const csvPath = path.join(reportsDir, 'GoRide_Appium_500_Test_Results.csv');
 
     await workbook.xlsx.writeFile(excelPath);
     fs.writeFileSync(csvPath, csvRows.join('\n'), 'utf8');

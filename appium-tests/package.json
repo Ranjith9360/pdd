@@ -1,5 +1,5 @@
 {
-  "name": "pdd-pwa-appium-tests",
+  "name": "goride-app-appium-tests",
   "version": "1.0.0",
   "description": "Appium E2E Mobile App Automation Testing Framework for App Frontend (500+ Unique Test Cases)",
   "type": "module",
