@@ -6,3 +6,8 @@ dist/
 local.properties
 .idea/
 *.log
+__pycache__/
+*.pyc
+.venv/
+*.zip
+

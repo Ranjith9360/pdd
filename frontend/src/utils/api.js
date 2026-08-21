@@ -1,11 +1,12 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: 'https://pdd-backend-3clv.onrender.com/api',
   headers: {
     'bypass-tunnel-reminder': 'true',
   }
 });
+
 
 // Add a request interceptor to include the JWT token
 API.interceptors.request.use((config) => {
