@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.microsoft.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <!-- Blue background circle -->
+  <path
+      android:fillColor="#3b82f6"
+      android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"/>
+  <!-- White car icon -->
+  <path
+      android:fillColor="#ffffff"
+      android:pathData="M75,55 L75,48 C75,42 70,38 65,38 L35,38 C30,38 25,42 25,48 L25,55 C20,55 18,58 18,62 L18,72 C18,73.5 19.5,75 21,75 L25,75 C26.5,75 28,73.5 28,72 L28,68 L72,68 L72,72 C72,73.5 73.5,75 75,75 L79,75 C80.5,75 82,73.5 82,72 L82,62 C82,58 80,55 75,55 Z M35,42 L65,42 L72,52 L28,52 Z M35,62 C32.8,62 31,60.2 31,58 C31,55.8 32.8,54 35,54 C37.2,54 39,55.8 39,58 C39,60.2 37.2,62 35,62 Z M65,62 C62.8,62 61,60.2 61,58 C61,55.8 62.8,54 65,54 C67.2,54 69,55.8 69,58 C69,60.2 67.2,62 65,62 Z"/>
+</vector>

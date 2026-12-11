@@ -1,0 +1,1392 @@
+{
+  "users": [
+    {
+      "_id": "pgirmoua3",
+      "name": "shyam",
+      "email": "ganesh442006@gmail.com",
+      "password": "$2a$10$ALPAAbt/80SzfnMWTzKpuOU24dQWNgNdWEGVWZr7R9XpfL4touvOS",
+      "phone": "6476667798",
+      "role": "passenger"
+    },
+    {
+      "_id": "uiorjn72l",
+      "name": "xyz",
+      "email": "ranjithssrimass@gmail.com",
+      "password": "$2a$10$yLWfmafl9kOZT41PfIOUIeoz9SRmx6HstyTh7FYCUV8Eiy2KyPpDK",
+      "phone": "6897666689",
+      "role": "passenger"
+    },
+    {
+      "_id": "55ej7vb0m",
+      "name": "hsfdfg",
+      "email": "shyamganeshc4292.sse@saveetha.com",
+      "password": "$2a$10$etLfaMKlHImhW4CZ.TL7JORVFq6pDGJCCagsdloUbh0R4Ge5FvzBm",
+      "phone": "2666253555",
+      "role": "passenger"
+<<<<<<< HEAD
+    },
+    {
+      "_id": "ni0g5ok81",
+      "name": "hema",
+      "email": "hemarahini01@gmail.com",
+      "password": "$2a$10$v7eFYt3ekYASE1Pl5yuW5OFDoEHMjH09qf3Gg0Tl980WH6At4Agn6",
+      "phone": "8122792759",
+      "role": "passenger",
+      "college": "",
+      "isAcademicVerified": false,
+      "walletBalance": 500,
+      "walletTransactions": [
+        {
+          "id": "tx-e0ynr",
+          "amount": 500,
+          "type": "credit",
+          "description": "Welcome Bonus coins credited",
+          "timestamp": "2026-12-11T05:49:54.753Z"
+        }
+      ],
+      "sustainability": {
+        "co2SavedKg": 0,
+        "ecoPoints": 0
+      }
+    },
+    {
+      "_id": "7p7sr70p1",
+      "name": "gunalakshme",
+      "email": "pgunalakshme2005@gmail.com",
+      "password": "$2a$10$Q885tXN9JKxof/D9LiNzf.BgQm/Iswu7kFiEsEXkl29Ra6Z6kiXly",
+      "phone": "9087098514",
+      "role": "passenger",
+      "college": "",
+      "isAcademicVerified": false,
+      "walletBalance": 500,
+      "walletTransactions": [
+        {
+          "id": "tx-5c9vl",
+          "amount": 500,
+          "type": "credit",
+          "description": "Welcome Bonus coins credited",
+          "timestamp": "2026-12-11T07:31:10.585Z"
+        }
+      ],
+      "sustainability": {
+        "co2SavedKg": 0,
+        "ecoPoints": 0
+      }
+=======
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
+    }
+  ],
+  "rides": [
+    {
+      "_id": "eowiaxztu",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "fare": 18,
+      "type": "on-demand",
+      "status": "accepted"
+    },
+    {
+      "_id": "3f3zkc7oo",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "fare": 18,
+      "type": "on-demand",
+      "status": "accepted"
+    },
+    {
+      "_id": "uzdu717ee",
+      "pickup": {
+        "address": "chennai",
+        "lat": 0,
+        "lng": 0
+      },
+      "dropoff": {
+        "address": "banglore",
+        "lat": 0,
+        "lng": 0
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "notes": "",
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 81,
+      "surge": 1.1,
+      "createdAt": "2026-05-11T16:30:09.184Z"
+    },
+    {
+      "_id": "rdihb9ofg",
+      "pickup": {
+        "address": "cchennai",
+        "lat": 0,
+        "lng": 0
+      },
+      "dropoff": {
+        "address": "banglore",
+        "lat": 0,
+        "lng": 0
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "notes": "",
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 81,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:33:29.518Z"
+    },
+    {
+      "_id": "mf8xgi5h8",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "status": "accepted",
+      "distance": 3,
+      "duration": 10,
+      "fare": 28,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:34:54.649Z"
+    },
+    {
+      "_id": "60r2r697n",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Marina Beach",
+        "lat": 13.0475,
+        "lng": 80.2824
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 12,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:35:12.702Z"
+    },
+    {
+      "_id": "37o4yipq8",
+      "pickup": {
+        "address": "chennai",
+        "lat": 0,
+        "lng": 0
+      },
+      "dropoff": {
+        "address": "banglore",
+        "lat": 0,
+        "lng": 0
+      },
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "notes": "",
+      "status": "requested",
+      "distance": 3,
+      "duration": 10,
+      "fare": 81,
+      "surge": 1.1,
+      "createdAt": "2026-05-14T13:57:54.696Z"
+<<<<<<< HEAD
+    },
+    {
+      "_id": "trayxpnyh",
+      "passenger": "ni0g5ok81",
+      "pickup": {
+        "address": "Chennai Central Station",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "dropoff": {
+        "address": "Coimbatore Airport (CJB)",
+        "lat": 11.03,
+        "lng": 77.0434
+      },
+      "intermediateStops": [],
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "status": "requested",
+      "encodedPolyline": "{eznA{z|hN`o@fy@`o@`lA`o@`lAbo@dlA`o@dlAbo@dlA`o@flAbo@hlAdo@jlAbo@jlAdo@llAdo@llAfo@nlAfo@nlAfo@plAho@rlAjo@rlAjo@rlAjo@tlAlo@vlAlo@tlAno@xlApo@vlApo@xlAro@xlAto@xlAto@zlAvo@xlAxo@zlAxo@zlAzo@zlAzo@|lA~o@zlA~o@zlA~o@zlAbp@zlAbp@zlAbp@zlAfp@zlAfp@xlAhp@xlAhp@xlAjp@xlAjp@vlAnp@vlAlp@vlApp@tlAnp@rlArp@tlArp@rlArp@plAtp@plAtp@nlAtp@llAvp@llAvp@llAxp@jlAxp@hlAxp@flAxp@flAzp@dlAxp@dlAzp@blAzp@`lAzp@`lAxp@|kAzp@|kAzp@|kAzp@zkAxp@xkAzp@vkAxp@vkAxp@tkAxp@rkAxp@rkAvp@pkAvp@pkAtp@nkAtp@lkAtp@lkArp@jkArp@jkArp@hkAnp@hkApp@hkAlp@fkAnp@dkAjp@dkAjp@dkAhp@dkAhp@bkAfp@dkAfp@bkAbp@`kAbp@bkAbp@bkA~o@`kA~o@`kA~o@bkAzo@`kAzo@bkAxo@`kAxo@bkAvo@bkAto@bkAto@bkAro@dkApo@dkApo@dkAno@dkAlo@fkAlo@fkAjo@hkAjo@hkAjo@hkAho@jkAfo@lkAfo@lkAfo@nkAdo@nkAdo@pkAbo@pkAdo@rkAbo@tkA`o@vkAbo@vkA`o@vkAbo@zkA`o@zkA`o@|kA`o@|kA`o@~kA`o@`lA`o@`lAbo@dlA`o@dlAbo@dlA`o@flAbo@hlAdo@jlAbo@jlAdo@llAdo@llAfo@nlAfo@nlAfo@plAho@rlAjo@rlAjo@rlAjo@tlAlo@vlAlo@tlAno@xlApo@vlApo@xlAro@xlAto@xlAto@zlAvo@xlAxo@zlAxo@zlAzo@zlAzo@|lA~o@zlA~o@zlA~o@zlAbp@zlAbp@zlAbp@zlAfp@zlAfp@xlAhp@xlAhp@xlAjp@xlAjp@vlAnp@vlAlp@vlApp@tlAnp@rlArp@tlArp@rlArp@plAtp@plAtp@nlAtp@llAvp@llAvp@llAxp@jlAxp@hlAxp@flAxp@flAzp@dlAxp@dlAzp@blAzp@`lAzp@`lAxp@|kAzp@|kAzp@|kAzp@zkAxp@xkAzp@vkAxp@vkAxp@tkAxp@rkAxp@rkAvp@pkAvp@pkAtp@nkAtp@lkAtp@lkArp@jkArp@jkArp@hkAnp@hkApp@hkAlp@fkAnp@dkAjp@dkAjp@dkAhp@dkAhp@bkAfp@dkAfp@bkAbp@`kAbp@bkAbp@bkA~o@`kA~o@`kA~o@bkAzo@`kAzo@bkAxo@`kAxo@bkAvo@bkAto@bkAto@bkAro@dkApo@dkApo@dkAno@dkAlo@fkAlo@fkAjo@hkAjo@hkAjo@hkAho@jkAfo@lkAfo@lkAfo@nkAdo@nkAdo@pkAbo@pkAdo@rkAbo@tkA`o@vkAbo@vkA`o@vkAbo@zkA`o@zkA`o@|kA`o@t~A",
+      "routeCoordinates": [
+        {
+          "lat": 13.0827,
+          "lng": 80.2707
+        },
+        {
+          "lat": 13.0750091017527,
+          "lng": 80.26137861102063
+        },
+        {
+          "lat": 13.067317872681263,
+          "lng": 80.24905032988036
+        },
+        {
+          "lat": 13.059625982722459,
+          "lng": 80.23671518036657
+        },
+        {
+          "lat": 13.051933103333118,
+          "lng": 80.22437320206419
+        },
+        {
+          "lat": 13.044238908245797,
+          "lng": 80.2120244502645
+        },
+        {
+          "lat": 13.036543074219194,
+          "lng": 80.19966899583811
+        },
+        {
+          "lat": 13.028845281781624,
+          "lng": 80.18730692507185
+        },
+        {
+          "lat": 13.02114521596581,
+          "lng": 80.17493833947037
+        },
+        {
+          "lat": 13.013442567033314,
+          "lng": 80.16256335552264
+        },
+        {
+          "lat": 13.005737031186953,
+          "lng": 80.150182104434
+        },
+        {
+          "lat": 12.99802831126954,
+          "lng": 80.13779473182446
+        },
+        {
+          "lat": 12.990316117447346,
+          "lng": 80.12540139739369
+        },
+        {
+          "lat": 12.982600167876745,
+          "lng": 80.11300227455376
+        },
+        {
+          "lat": 12.974880189352442,
+          "lng": 80.10059755003027
+        },
+        {
+          "lat": 12.96715591793587,
+          "lng": 80.08818742343286
+        },
+        {
+          "lat": 12.95942709956225,
+          "lng": 80.07577210679612
+        },
+        {
+          "lat": 12.951693490624955,
+          "lng": 80.06335182409187
+        },
+        {
+          "lat": 12.9439548585358,
+          "lng": 80.0509268107141
+        },
+        {
+          "lat": 12.936210982260018,
+          "lng": 80.03849731293744
+        },
+        {
+          "lat": 12.928461652824634,
+          "lng": 80.02606358735082
+        },
+        {
+          "lat": 12.920706673799117,
+          "lng": 80.01362590026729
+        },
+        {
+          "lat": 12.912945861747172,
+          "lng": 80.00118452711136
+        },
+        {
+          "lat": 12.905179046648653,
+          "lng": 79.98873975178579
+        },
+        {
+          "lat": 12.897406072290616,
+          "lng": 79.97629186601829
+        },
+        {
+          "lat": 12.889626796626608,
+          "lng": 79.96384116869078
+        },
+        {
+          "lat": 12.881841092103384,
+          "lng": 79.9513879651518
+        },
+        {
+          "lat": 12.874048845954281,
+          "lng": 79.9389325665143
+        },
+        {
+          "lat": 12.86624996045858,
+          "lng": 79.92647528894001
+        },
+        {
+          "lat": 12.858444353166282,
+          "lng": 79.91401645291225
+        },
+        {
+          "lat": 12.850631957087726,
+          "lng": 79.90155638249891
+        },
+        {
+          "lat": 12.84281272084768,
+          "lng": 79.88909540460689
+        },
+        {
+          "lat": 12.834986608803506,
+          "lng": 79.87663384823043
+        },
+        {
+          "lat": 12.827153601127131,
+          "lng": 79.86417204369423
+        },
+        {
+          "lat": 12.819313693850662,
+          "lng": 79.85171032189379
+        },
+        {
+          "lat": 12.8114668988755,
+          "lng": 79.83924901353436
+        },
+        {
+          "lat": 12.803613243944982,
+          "lng": 79.82678844837015
+        },
+        {
+          "lat": 12.79575277258056,
+          "lng": 79.81432895444613
+        },
+        {
+          "lat": 12.787885543981695,
+          "lng": 79.80187085734327
+        },
+        {
+          "lat": 12.780011632889712,
+          "lng": 79.78941447942991
+        },
+        {
+          "lat": 12.772131129415884,
+          "lng": 79.77696013912008
+        },
+        {
+          "lat": 12.76424413883417,
+          "lng": 79.76450815014135
+        },
+        {
+          "lat": 12.756350781339085,
+          "lng": 79.75205882081316
+        },
+        {
+          "lat": 12.748451191769252,
+          "lng": 79.73961245333759
+        },
+        {
+          "lat": 12.740545519297264,
+          "lng": 79.72716934310442
+        },
+        {
+          "lat": 12.732633927086582,
+          "lng": 79.71472977801164
+        },
+        {
+          "lat": 12.724716591916259,
+          "lng": 79.70229403780336
+        },
+        {
+          "lat": 12.716793703774336,
+          "lng": 79.68986239342625
+        },
+        {
+          "lat": 12.70886546542087,
+          "lng": 79.67743510640649
+        },
+        {
+          "lat": 12.70093209192157,
+          "lng": 79.66501242824822
+        },
+        {
+          "lat": 12.692993810153157,
+          "lng": 79.65259459985496
+        },
+        {
+          "lat": 12.685050858281512,
+          "lng": 79.64018185097574
+        },
+        {
+          "lat": 12.677103485213918,
+          "lng": 79.62777439967641
+        },
+        {
+          "lat": 12.66915195002654,
+          "lng": 79.61537245183834
+        },
+        {
+          "lat": 12.66119652136856,
+          "lng": 79.60297620068468
+        },
+        {
+          "lat": 12.653237476844255,
+          "lng": 79.59058582633605
+        },
+        {
+          "lat": 12.645275102374526,
+          "lng": 79.57820149539626
+        },
+        {
+          "lat": 12.637309691539246,
+          "lng": 79.56582336056901
+        },
+        {
+          "lat": 12.629341544902024,
+          "lng": 79.55345156030684
+        },
+        {
+          "lat": 12.621370969318908,
+          "lng": 79.54108621849248
+        },
+        {
+          "lat": 12.613398277232594,
+          "lng": 79.52872744415413
+        },
+        {
+          "lat": 12.605423785953809,
+          "lng": 79.51637533121452
+        },
+        {
+          "lat": 12.597447816931474,
+          "lng": 79.50402995827496
+        },
+        {
+          "lat": 12.58947069501337,
+          "lng": 79.49169138843455
+        },
+        {
+          "lat": 12.581492747698976,
+          "lng": 79.47935966914504
+        },
+        {
+          "lat": 12.573514304386208,
+          "lng": 79.4670348321017
+        },
+        {
+          "lat": 12.565535695613793,
+          "lng": 79.4547168931704
+        },
+        {
+          "lat": 12.557557252301025,
+          "lng": 79.44240585235114
+        },
+        {
+          "lat": 12.549579304986631,
+          "lng": 79.43010169377806
+        },
+        {
+          "lat": 12.541602183068527,
+          "lng": 79.41780438575587
+        },
+        {
+          "lat": 12.533626214046192,
+          "lng": 79.40551388083284
+        },
+        {
+          "lat": 12.525651722767407,
+          "lng": 79.39323011590986
+        },
+        {
+          "lat": 12.517679030681093,
+          "lng": 79.3809530123856
+        },
+        {
+          "lat": 12.509708455097977,
+          "lng": 79.36868247633737
+        },
+        {
+          "lat": 12.501740308460755,
+          "lng": 79.35641839873695
+        },
+        {
+          "lat": 12.493774897625475,
+          "lng": 79.3441606557016
+        },
+        {
+          "lat": 12.485812523155746,
+          "lng": 79.3319091087788
+        },
+        {
+          "lat": 12.477853478631442,
+          "lng": 79.31966360526484
+        },
+        {
+          "lat": 12.469898049973459,
+          "lng": 79.3074239785559
+        },
+        {
+          "lat": 12.461946514786083,
+          "lng": 79.29519004853137
+        },
+        {
+          "lat": 12.453999141718489,
+          "lng": 79.2829616219681
+        },
+        {
+          "lat": 12.446056189846844,
+          "lng": 79.27073849298473
+        },
+        {
+          "lat": 12.43811790807843,
+          "lng": 79.2585204435154
+        },
+        {
+          "lat": 12.430184534579132,
+          "lng": 79.24630724381107
+        },
+        {
+          "lat": 12.422256296225665,
+          "lng": 79.23409865296824
+        },
+        {
+          "lat": 12.414333408083742,
+          "lng": 79.22189441948275
+        },
+        {
+          "lat": 12.40641607291342,
+          "lng": 79.20969428182843
+        },
+        {
+          "lat": 12.398504480702737,
+          "lng": 79.19749796905862
+        },
+        {
+          "lat": 12.390598808230749,
+          "lng": 79.18530520142919
+        },
+        {
+          "lat": 12.382699218660916,
+          "lng": 79.17311569104217
+        },
+        {
+          "lat": 12.37480586116583,
+          "lng": 79.16092914250777
+        },
+        {
+          "lat": 12.366918870584117,
+          "lng": 79.1487452536239
+        },
+        {
+          "lat": 12.359038367110289,
+          "lng": 79.13656371607112
+        },
+        {
+          "lat": 12.351164456018306,
+          "lng": 79.1243842161219
+        },
+        {
+          "lat": 12.343297227419441,
+          "lng": 79.11220643536215
+        },
+        {
+          "lat": 12.335436756055019,
+          "lng": 79.10003005142359
+        },
+        {
+          "lat": 12.327583101124501,
+          "lng": 79.0878547387252
+        },
+        {
+          "lat": 12.31973630614934,
+          "lng": 79.07568016922204
+        },
+        {
+          "lat": 12.31189639887287,
+          "lng": 79.06350601315988
+        },
+        {
+          "lat": 12.304063391196495,
+          "lng": 79.05133193983347
+        },
+        {
+          "lat": 12.29623727915232,
+          "lng": 79.03915761834735
+        },
+        {
+          "lat": 12.288418042912275,
+          "lng": 79.02698271837677
+        },
+        {
+          "lat": 12.28060564683372,
+          "lng": 79.01480691092752
+        },
+        {
+          "lat": 12.272800039541421,
+          "lng": 79.00262986909269
+        },
+        {
+          "lat": 12.26500115404572,
+          "lng": 78.99045126880438
+        },
+        {
+          "lat": 12.257208907896617,
+          "lng": 78.97827078957927
+        },
+        {
+          "lat": 12.249423203373393,
+          "lng": 78.96608811525566
+        },
+        {
+          "lat": 12.241643927709385,
+          "lng": 78.95390293472057
+        },
+        {
+          "lat": 12.233870953351348,
+          "lng": 78.94171494262548
+        },
+        {
+          "lat": 12.226104138252829,
+          "lng": 78.92952384008846
+        },
+        {
+          "lat": 12.218343326200884,
+          "lng": 78.9173293353818
+        },
+        {
+          "lat": 12.210588347175367,
+          "lng": 78.90513114460273
+        },
+        {
+          "lat": 12.202839017739983,
+          "lng": 78.89292899232674
+        },
+        {
+          "lat": 12.1950951414642,
+          "lng": 78.88072261224082
+        },
+        {
+          "lat": 12.187356509375046,
+          "lng": 78.86851174775599
+        },
+        {
+          "lat": 12.179622900437751,
+          "lng": 78.85629615259765
+        },
+        {
+          "lat": 12.171894082064131,
+          "lng": 78.84407559137179
+        },
+        {
+          "lat": 12.164169810647559,
+          "lng": 78.83184984010661
+        },
+        {
+          "lat": 12.156449832123256,
+          "lng": 78.8196186867675
+        },
+        {
+          "lat": 12.148733882552655,
+          "lng": 78.80738193174483
+        },
+        {
+          "lat": 12.141021688730461,
+          "lng": 78.795139388313
+        },
+        {
+          "lat": 12.133312968813048,
+          "lng": 78.78289088305995
+        },
+        {
+          "lat": 12.125607432966687,
+          "lng": 78.770636256286
+        },
+        {
+          "lat": 12.117904784034192,
+          "lng": 78.75837536237114
+        },
+        {
+          "lat": 12.110204718218377,
+          "lng": 78.74610807011003
+        },
+        {
+          "lat": 12.102506925780807,
+          "lng": 78.73383426301368
+        },
+        {
+          "lat": 12.094811091754204,
+          "lng": 78.72155383957747
+        },
+        {
+          "lat": 12.087116896666883,
+          "lng": 78.70926671351457
+        },
+        {
+          "lat": 12.079424017277542,
+          "lng": 78.69697281395436
+        },
+        {
+          "lat": 12.071732127318738,
+          "lng": 78.68467208560556
+        },
+        {
+          "lat": 12.0640408982473,
+          "lng": 78.67236448888323
+        },
+        {
+          "lat": 12.05635,
+          "lng": 78.66005
+        },
+        {
+          "lat": 12.0486591017527,
+          "lng": 78.64772861102064
+        },
+        {
+          "lat": 12.040967872681263,
+          "lng": 78.63540032988035
+        },
+        {
+          "lat": 12.033275982722458,
+          "lng": 78.62306518036658
+        },
+        {
+          "lat": 12.025583103333119,
+          "lng": 78.61072320206418
+        },
+        {
+          "lat": 12.017888908245796,
+          "lng": 78.5983744502645
+        },
+        {
+          "lat": 12.010193074219194,
+          "lng": 78.5860189958381
+        },
+        {
+          "lat": 12.002495281781624,
+          "lng": 78.57365692507184
+        },
+        {
+          "lat": 11.994795215965809,
+          "lng": 78.56128833947038
+        },
+        {
+          "lat": 11.987092567033313,
+          "lng": 78.54891335552263
+        },
+        {
+          "lat": 11.979387031186953,
+          "lng": 78.536532104434
+        },
+        {
+          "lat": 11.971678311269539,
+          "lng": 78.52414473182445
+        },
+        {
+          "lat": 11.963966117447345,
+          "lng": 78.5117513973937
+        },
+        {
+          "lat": 11.956250167876743,
+          "lng": 78.49935227455376
+        },
+        {
+          "lat": 11.948530189352441,
+          "lng": 78.48694755003027
+        },
+        {
+          "lat": 11.940805917935869,
+          "lng": 78.47453742343286
+        },
+        {
+          "lat": 11.933077099562249,
+          "lng": 78.46212210679612
+        },
+        {
+          "lat": 11.925343490624954,
+          "lng": 78.44970182409187
+        },
+        {
+          "lat": 11.9176048585358,
+          "lng": 78.4372768107141
+        },
+        {
+          "lat": 11.909860982260017,
+          "lng": 78.42484731293744
+        },
+        {
+          "lat": 11.902111652824633,
+          "lng": 78.41241358735083
+        },
+        {
+          "lat": 11.894356673799116,
+          "lng": 78.39997590026728
+        },
+        {
+          "lat": 11.886595861747171,
+          "lng": 78.38753452711137
+        },
+        {
+          "lat": 11.878829046648653,
+          "lng": 78.37508975178578
+        },
+        {
+          "lat": 11.871056072290616,
+          "lng": 78.3626418660183
+        },
+        {
+          "lat": 11.863276796626607,
+          "lng": 78.35019116869077
+        },
+        {
+          "lat": 11.855491092103383,
+          "lng": 78.3377379651518
+        },
+        {
+          "lat": 11.84769884595428,
+          "lng": 78.3252825665143
+        },
+        {
+          "lat": 11.83989996045858,
+          "lng": 78.31282528894
+        },
+        {
+          "lat": 11.83209435316628,
+          "lng": 78.30036645291226
+        },
+        {
+          "lat": 11.824281957087726,
+          "lng": 78.2879063824989
+        },
+        {
+          "lat": 11.81646272084768,
+          "lng": 78.2754454046069
+        },
+        {
+          "lat": 11.808636608803505,
+          "lng": 78.26298384823042
+        },
+        {
+          "lat": 11.80080360112713,
+          "lng": 78.25052204369422
+        },
+        {
+          "lat": 11.79296369385066,
+          "lng": 78.2380603218938
+        },
+        {
+          "lat": 11.785116898875499,
+          "lng": 78.22559901353435
+        },
+        {
+          "lat": 11.777263243944981,
+          "lng": 78.21313844837016
+        },
+        {
+          "lat": 11.769402772580559,
+          "lng": 78.20067895444612
+        },
+        {
+          "lat": 11.761535543981694,
+          "lng": 78.18822085734328
+        },
+        {
+          "lat": 11.753661632889711,
+          "lng": 78.1757644794299
+        },
+        {
+          "lat": 11.745781129415883,
+          "lng": 78.16331013912007
+        },
+        {
+          "lat": 11.73789413883417,
+          "lng": 78.15085815014136
+        },
+        {
+          "lat": 11.730000781339085,
+          "lng": 78.13840882081315
+        },
+        {
+          "lat": 11.722101191769251,
+          "lng": 78.12596245333759
+        },
+        {
+          "lat": 11.714195519297263,
+          "lng": 78.11351934310441
+        },
+        {
+          "lat": 11.70628392708658,
+          "lng": 78.10107977801165
+        },
+        {
+          "lat": 11.698366591916258,
+          "lng": 78.08864403780336
+        },
+        {
+          "lat": 11.690443703774335,
+          "lng": 78.07621239342625
+        },
+        {
+          "lat": 11.682515465420868,
+          "lng": 78.0637851064065
+        },
+        {
+          "lat": 11.67458209192157,
+          "lng": 78.05136242824821
+        },
+        {
+          "lat": 11.666643810153156,
+          "lng": 78.03894459985497
+        },
+        {
+          "lat": 11.658700858281511,
+          "lng": 78.02653185097573
+        },
+        {
+          "lat": 11.650753485213917,
+          "lng": 78.01412439967642
+        },
+        {
+          "lat": 11.642801950026541,
+          "lng": 78.00172245183835
+        },
+        {
+          "lat": 11.634846521368559,
+          "lng": 77.98932620068467
+        },
+        {
+          "lat": 11.626887476844255,
+          "lng": 77.97693582633606
+        },
+        {
+          "lat": 11.618925102374526,
+          "lng": 77.96455149539625
+        },
+        {
+          "lat": 11.610959691539245,
+          "lng": 77.95217336056902
+        },
+        {
+          "lat": 11.602991544902023,
+          "lng": 77.93980156030683
+        },
+        {
+          "lat": 11.595020969318908,
+          "lng": 77.92743621849247
+        },
+        {
+          "lat": 11.587048277232594,
+          "lng": 77.91507744415414
+        },
+        {
+          "lat": 11.579073785953808,
+          "lng": 77.90272533121451
+        },
+        {
+          "lat": 11.571097816931474,
+          "lng": 77.89037995827496
+        },
+        {
+          "lat": 11.56312069501337,
+          "lng": 77.87804138843454
+        },
+        {
+          "lat": 11.555142747698975,
+          "lng": 77.86570966914505
+        },
+        {
+          "lat": 11.547164304386207,
+          "lng": 77.8533848321017
+        },
+        {
+          "lat": 11.539185695613792,
+          "lng": 77.84106689317039
+        },
+        {
+          "lat": 11.531207252301025,
+          "lng": 77.82875585235115
+        },
+        {
+          "lat": 11.52322930498663,
+          "lng": 77.81645169377805
+        },
+        {
+          "lat": 11.515252183068526,
+          "lng": 77.80415438575588
+        },
+        {
+          "lat": 11.507276214046191,
+          "lng": 77.79186388083284
+        },
+        {
+          "lat": 11.499301722767406,
+          "lng": 77.77958011590987
+        },
+        {
+          "lat": 11.491329030681092,
+          "lng": 77.76730301238561
+        },
+        {
+          "lat": 11.483358455097976,
+          "lng": 77.75503247633736
+        },
+        {
+          "lat": 11.475390308460755,
+          "lng": 77.74276839873696
+        },
+        {
+          "lat": 11.467424897625474,
+          "lng": 77.7305106557016
+        },
+        {
+          "lat": 11.459462523155745,
+          "lng": 77.71825910877881
+        },
+        {
+          "lat": 11.451503478631441,
+          "lng": 77.70601360526483
+        },
+        {
+          "lat": 11.443548049973458,
+          "lng": 77.69377397855591
+        },
+        {
+          "lat": 11.435596514786083,
+          "lng": 77.68154004853137
+        },
+        {
+          "lat": 11.427649141718488,
+          "lng": 77.66931162196809
+        },
+        {
+          "lat": 11.419706189846844,
+          "lng": 77.65708849298474
+        },
+        {
+          "lat": 11.41176790807843,
+          "lng": 77.64487044351539
+        },
+        {
+          "lat": 11.403834534579131,
+          "lng": 77.63265724381108
+        },
+        {
+          "lat": 11.395906296225665,
+          "lng": 77.62044865296824
+        },
+        {
+          "lat": 11.387983408083741,
+          "lng": 77.60824441948276
+        },
+        {
+          "lat": 11.380066072913419,
+          "lng": 77.59604428182844
+        },
+        {
+          "lat": 11.372154480702736,
+          "lng": 77.58384796905861
+        },
+        {
+          "lat": 11.364248808230748,
+          "lng": 77.5716552014292
+        },
+        {
+          "lat": 11.356349218660915,
+          "lng": 77.55946569104216
+        },
+        {
+          "lat": 11.34845586116583,
+          "lng": 77.54727914250778
+        },
+        {
+          "lat": 11.340568870584116,
+          "lng": 77.5350952536239
+        },
+        {
+          "lat": 11.332688367110288,
+          "lng": 77.52291371607112
+        },
+        {
+          "lat": 11.324814456018306,
+          "lng": 77.5107342161219
+        },
+        {
+          "lat": 11.31694722741944,
+          "lng": 77.49855643536215
+        },
+        {
+          "lat": 11.309086756055018,
+          "lng": 77.4863800514236
+        },
+        {
+          "lat": 11.3012331011245,
+          "lng": 77.47420473872519
+        },
+        {
+          "lat": 11.293386306149339,
+          "lng": 77.46203016922205
+        },
+        {
+          "lat": 11.285546398872869,
+          "lng": 77.44985601315987
+        },
+        {
+          "lat": 11.277713391196494,
+          "lng": 77.43768193983347
+        },
+        {
+          "lat": 11.26988727915232,
+          "lng": 77.42550761834735
+        },
+        {
+          "lat": 11.262068042912274,
+          "lng": 77.41333271837676
+        },
+        {
+          "lat": 11.25425564683372,
+          "lng": 77.40115691092753
+        },
+        {
+          "lat": 11.24645003954142,
+          "lng": 77.38897986909268
+        },
+        {
+          "lat": 11.23865115404572,
+          "lng": 77.37680126880439
+        },
+        {
+          "lat": 11.230858907896616,
+          "lng": 77.36462078957928
+        },
+        {
+          "lat": 11.223073203373392,
+          "lng": 77.35243811525565
+        },
+        {
+          "lat": 11.215293927709384,
+          "lng": 77.34025293472058
+        },
+        {
+          "lat": 11.207520953351347,
+          "lng": 77.32806494262547
+        },
+        {
+          "lat": 11.199754138252828,
+          "lng": 77.31587384008847
+        },
+        {
+          "lat": 11.191993326200883,
+          "lng": 77.30367933538179
+        },
+        {
+          "lat": 11.184238347175366,
+          "lng": 77.29148114460274
+        },
+        {
+          "lat": 11.176489017739982,
+          "lng": 77.27927899232675
+        },
+        {
+          "lat": 11.1687451414642,
+          "lng": 77.26707261224081
+        },
+        {
+          "lat": 11.161006509375046,
+          "lng": 77.254861747756
+        },
+        {
+          "lat": 11.15327290043775,
+          "lng": 77.24264615259764
+        },
+        {
+          "lat": 11.14554408206413,
+          "lng": 77.2304255913718
+        },
+        {
+          "lat": 11.137819810647558,
+          "lng": 77.2181998401066
+        },
+        {
+          "lat": 11.130099832123257,
+          "lng": 77.20596868676749
+        },
+        {
+          "lat": 11.122383882552654,
+          "lng": 77.19373193174484
+        },
+        {
+          "lat": 11.11467168873046,
+          "lng": 77.181489388313
+        },
+        {
+          "lat": 11.106962968813047,
+          "lng": 77.16924088305996
+        },
+        {
+          "lat": 11.099257432966686,
+          "lng": 77.15698625628599
+        },
+        {
+          "lat": 11.09155478403419,
+          "lng": 77.14472536237115
+        },
+        {
+          "lat": 11.083854718218376,
+          "lng": 77.13245807011002
+        },
+        {
+          "lat": 11.076156925780806,
+          "lng": 77.12018426301367
+        },
+        {
+          "lat": 11.068461091754203,
+          "lng": 77.10790383957747
+        },
+        {
+          "lat": 11.06076689666688,
+          "lng": 77.09561671351456
+        },
+        {
+          "lat": 11.05307401727754,
+          "lng": 77.08332281395437
+        },
+        {
+          "lat": 11.045382127318737,
+          "lng": 77.07102208560555
+        },
+        {
+          "lat": 11.0376908982473,
+          "lng": 77.05871448888324
+        },
+        {
+          "lat": 11.03,
+          "lng": 77.0434
+        }
+      ],
+      "segments": [
+        {
+          "startAddress": "Chennai Central Station",
+          "endAddress": "Coimbatore Airport (CJB)",
+          "distance": 523.3,
+          "duration": 785,
+          "encodedPolyline": "{eznA{z|hN`o@fy@`o@`lA`o@`lAbo@dlA`o@dlAbo@dlA`o@flAbo@hlAdo@jlAbo@jlAdo@llAdo@llAfo@nlAfo@nlAfo@plAho@rlAjo@rlAjo@rlAjo@tlAlo@vlAlo@tlAno@xlApo@vlApo@xlAro@xlAto@xlAto@zlAvo@xlAxo@zlAxo@zlAzo@zlAzo@|lA~o@zlA~o@zlA~o@zlAbp@zlAbp@zlAbp@zlAfp@zlAfp@xlAhp@xlAhp@xlAjp@xlAjp@vlAnp@vlAlp@vlApp@tlAnp@rlArp@tlArp@rlArp@plAtp@plAtp@nlAtp@llAvp@llAvp@llAxp@jlAxp@hlAxp@flAxp@flAzp@dlAxp@dlAzp@blAzp@`lAzp@`lAxp@|kAzp@|kAzp@|kAzp@zkAxp@xkAzp@vkAxp@vkAxp@tkAxp@rkAxp@rkAvp@pkAvp@pkAtp@nkAtp@lkAtp@lkArp@jkArp@jkArp@hkAnp@hkApp@hkAlp@fkAnp@dkAjp@dkAjp@dkAhp@dkAhp@bkAfp@dkAfp@bkAbp@`kAbp@bkAbp@bkA~o@`kA~o@`kA~o@bkAzo@`kAzo@bkAxo@`kAxo@bkAvo@bkAto@bkAto@bkAro@dkApo@dkApo@dkAno@dkAlo@fkAlo@fkAjo@hkAjo@hkAjo@hkAho@jkAfo@lkAfo@lkAfo@nkAdo@nkAdo@pkAbo@pkAdo@rkAbo@tkA`o@vkAbo@vkA`o@vkAbo@zkA`o@zkA`o@|kA`o@|kA`o@~kA`o@`lA`o@`lAbo@dlA`o@dlAbo@dlA`o@flAbo@hlAdo@jlAbo@jlAdo@llAdo@llAfo@nlAfo@nlAfo@plAho@rlAjo@rlAjo@rlAjo@tlAlo@vlAlo@tlAno@xlApo@vlApo@xlAro@xlAto@xlAto@zlAvo@xlAxo@zlAxo@zlAzo@zlAzo@|lA~o@zlA~o@zlA~o@zlAbp@zlAbp@zlAbp@zlAfp@zlAfp@xlAhp@xlAhp@xlAjp@xlAjp@vlAnp@vlAlp@vlApp@tlAnp@rlArp@tlArp@rlArp@plAtp@plAtp@nlAtp@llAvp@llAvp@llAxp@jlAxp@hlAxp@flAxp@flAzp@dlAxp@dlAzp@blAzp@`lAzp@`lAxp@|kAzp@|kAzp@|kAzp@zkAxp@xkAzp@vkAxp@vkAxp@tkAxp@rkAxp@rkAvp@pkAvp@pkAtp@nkAtp@lkAtp@lkArp@jkArp@jkArp@hkAnp@hkApp@hkAlp@fkAnp@dkAjp@dkAjp@dkAhp@dkAhp@bkAfp@dkAfp@bkAbp@`kAbp@bkAbp@bkA~o@`kA~o@`kA~o@bkAzo@`kAzo@bkAxo@`kAxo@bkAvo@bkAto@bkAto@bkAro@dkApo@dkApo@dkAno@dkAlo@fkAlo@fkAjo@hkAjo@hkAjo@hkAho@jkAfo@lkAfo@lkAfo@nkAdo@nkAdo@pkAbo@pkAdo@rkAbo@tkA`o@vkAbo@vkA`o@vkAbo@zkA`o@zkA`o@|kA`o@t~A"
+        }
+      ],
+      "distance": 523.3,
+      "duration": 785,
+      "fare": 10516,
+      "otpPin": "4038",
+      "otpVerified": false,
+      "paymentStatus": "unpaid",
+      "carbonSaved": 0,
+      "createdAt": "2026-12-11T06:53:20.244Z"
+    },
+    {
+      "_id": "nqgei35qz",
+      "passenger": "7p7sr70p1",
+      "pickup": {
+        "address": "Gandhipuram Bus Stand",
+        "lat": 11.0175,
+        "lng": 76.9678
+      },
+      "dropoff": {
+        "address": "Coimbatore Airport (CJB)",
+        "lat": 11.03,
+        "lng": 77.0434
+      },
+      "intermediateStops": [],
+      "type": "on-demand",
+      "availableSeats": 0,
+      "totalSeats": 4,
+      "status": "requested",
+      "encodedPolyline": "kzfbAwwwtMsYinAdLorBgr@o}AdLohAsYulB",
+      "routeCoordinates": [
+        {
+          "lat": 11.0175,
+          "lng": 76.9678
+        },
+        {
+          "lat": 11.021763355756876,
+          "lng": 76.98049294901686
+        },
+        {
+          "lat": 11.019646830451114,
+          "lng": 76.99896705098313
+        },
+        {
+          "lat": 11.027853169548886,
+          "lng": 77.01408705098312
+        },
+        {
+          "lat": 11.025736644243123,
+          "lng": 77.02585294901688
+        },
+        {
+          "lat": 11.03,
+          "lng": 77.0434
+        }
+      ],
+      "segments": [
+        {
+          "startAddress": "Gandhipuram Bus Stand",
+          "endAddress": "Coimbatore Airport (CJB)",
+          "distance": 10.5,
+          "duration": 16,
+          "encodedPolyline": "kzfbAwwwtMsYinAdLorBgr@o}AdLohAsYulB"
+        }
+      ],
+      "distance": 10.5,
+      "duration": 16,
+      "fare": 196,
+      "otpPin": "1813",
+      "otpVerified": false,
+      "paymentStatus": "unpaid",
+      "carbonSaved": 0,
+      "createdAt": "2026-12-11T07:31:48.196Z"
+=======
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
+    }
+  ],
+  "drivers": [],
+  "pendingOtps": {
+    "shyamganesh@gmail.com": "675877",
+    "shyamganeshc4292.sse@saveetha.com": "601017",
+    "ganesh442006@gmail.com": "241580",
+    "ranjithssivaji@gmail.com": "148907",
+    "tamlgamin1780@gmail.com": "590527",
+    "demo1234@gmail.com": "746015"
+  }
+}

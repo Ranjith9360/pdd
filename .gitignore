@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.apk
+.gradle/
+local.properties
+.idea/
+*.log
+__pycache__/
+*.pyc
+.venv/
+*.zip
+
