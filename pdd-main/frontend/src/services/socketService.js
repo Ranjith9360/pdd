@@ -1,6 +1,10 @@
 import io from 'socket.io-client'
 
+<<<<<<< HEAD
 const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || window.location.origin
+=======
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000'
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
 
 let socket = null
 

@@ -15,11 +15,14 @@ export default defineConfig({
       '/api': {
         target: 'http://localhost:5000',
         changeOrigin: true,
+<<<<<<< HEAD
       },
       '/socket.io': {
         target: 'http://localhost:5000',
         ws: true,
         changeOrigin: true,
+=======
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
       }
     }
   }
