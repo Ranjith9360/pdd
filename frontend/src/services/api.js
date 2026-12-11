@@ -1,6 +1,10 @@
 import axios from 'axios'
 
+<<<<<<< HEAD
 const API_BASE_URL = import.meta.env.VITE_API_URL || '/api'
+=======
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://pdd-backend-3clv.onrender.com/api'
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
 
 
 // Create axios instance with default config

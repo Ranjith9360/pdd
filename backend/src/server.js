@@ -1,8 +1,11 @@
 import express from 'express';
 import http from 'http';
+<<<<<<< HEAD
 import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
+=======
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
 import { Server } from 'socket.io';
 import cors from 'cors';
 import dotenv from 'dotenv';
@@ -35,6 +38,7 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'success', message: 'GoRide API is running' });
 });
 
+<<<<<<< HEAD
 // Serve built frontend from the same HTTP server when available
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const frontendDistPath = path.resolve(__dirname, '../../frontend/dist');
@@ -50,6 +54,8 @@ if (fs.existsSync(frontendIndexPath)) {
   });
 }
 
+=======
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
 // Socket.io Connection
 io.on('connection', (socket) => {
   console.log(`User connected: ${socket.id}`);

@@ -23,6 +23,7 @@
       "password": "$2a$10$etLfaMKlHImhW4CZ.TL7JORVFq6pDGJCCagsdloUbh0R4Ge5FvzBm",
       "phone": "2666253555",
       "role": "passenger"
+<<<<<<< HEAD
     },
     {
       "_id": "ni0g5ok81",
@@ -71,6 +72,8 @@
         "co2SavedKg": 0,
         "ecoPoints": 0
       }
+=======
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
     }
   ],
   "rides": [
@@ -218,6 +221,7 @@
       "fare": 81,
       "surge": 1.1,
       "createdAt": "2026-05-14T13:57:54.696Z"
+<<<<<<< HEAD
     },
     {
       "_id": "trayxpnyh",
@@ -1372,6 +1376,8 @@
       "paymentStatus": "unpaid",
       "carbonSaved": 0,
       "createdAt": "2026-12-11T07:31:48.196Z"
+=======
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
     }
   ],
   "drivers": [],

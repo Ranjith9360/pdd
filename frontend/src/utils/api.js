@@ -1,7 +1,11 @@
 import axios from 'axios';
 
 const API = axios.create({
+<<<<<<< HEAD
   baseURL: import.meta.env.VITE_API_URL || '/api',
+=======
+  baseURL: 'https://pdd-backend-3clv.onrender.com/api',
+>>>>>>> 0e07aaab44ed0a43a38a07b7c52f8f589445ca2c
   headers: {
     'bypass-tunnel-reminder': 'true',
   }
