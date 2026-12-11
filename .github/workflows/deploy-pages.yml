@@ -32,7 +32,9 @@ jobs:
 
       - name: Build frontend
         working-directory: pdd-main/frontend
-        run: npx vite build --base=./
+        run: |
+          npx vite build --base=/pdd/
+          cp dist/index.html dist/404.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
